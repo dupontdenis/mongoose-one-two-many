@@ -1,0 +1,23 @@
+{
+  "name": "mongoose-howto",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.mjs",
+  "type": "module",
+  "scripts": {
+    "demo:bidirectional": "node approach-1-bidirectional/example.js",
+    "demo:unidirectional": "node approach-2-unidirectional/example.js",
+    "demo:both": "npm run demo:bidirectional && echo '\n\n' && npm run demo:unidirectional",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "mongoose": "^8.19.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
